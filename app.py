@@ -8,7 +8,7 @@ try:
     import predict as backend
 except Exception:
     st.error("The saved model could not be loaded. Check that the models folder is present "
-             "and launch with this project's virtual environment. See PROJECT_STATUS.md.")
+             "and launch with this project's virtual environment. See documentation/PROJECT_STATUS_HISTORY.md.")
     st.stop()
 
 # Presentation metadata only; validation and all model calculations stay in predict.py.
@@ -192,7 +192,7 @@ def model_information():
         a.metric("Test accuracy", f"{metadata['evaluation']['accuracy']:.1%}")
         b.metric("Test balanced accuracy", f"{metadata['evaluation']['balanced_accuracy']:.1%}")
         c.metric("Test ROC-AUC", f"{metadata['evaluation']['roc_auc']:.3f}")
-        st.caption("Rounded results recorded in PROJECT_STATUS.md and the saved notebook. "
+        st.caption("Rounded results recorded in documentation/PROJECT_STATUS_HISTORY.md and the saved notebook. "
                    "These describe overall evaluation on many applicants, not the approval probability "
                    "of an individual. No evaluation is rerun here.")
         st.write(f"The saved decision threshold is {float(backend._ARTIFACT['threshold']):.0%}. "
@@ -203,7 +203,7 @@ def model_information():
                  "has conflicting source definitions; major cards is restricted to its recorded 0/1 "
                  "code with unresolved count semantics. Unusual scenarios may lie outside representative "
                  "training inputs. Probabilities are model estimates, not guaranteed approval rates.")
-        st.caption("Source records: PROJECT_STATUS.md, credit_card_approval.ipynb, and the saved artifact. "
+        st.caption("Source records: documentation/PROJECT_STATUS_HISTORY.md, credit_card_approval.ipynb, and the saved artifact. "
                    "The app keeps applicant data only in the current local session; it does not write "
                    "applicants to disk or send them to external services.")
 

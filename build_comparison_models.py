@@ -31,7 +31,12 @@ def build():
     active = joblib.load(active_path)
     meta = active['metadata']
     dataset = ROOT / meta['dataset']['name']
-    assert hashlib.sha256(dataset.read_bytes()).hexdigest() == meta['dataset']['sha256']
+    if dataset.exists():
+        assert hashlib.sha256(dataset.read_bytes()).hexdigest() == meta['dataset']['sha256']
+    else:
+        dataset = ROOT / 'data/original_applications.csv'
+        expected = (ROOT / 'data/original_applications.sha256').read_text().split()[0]
+        assert hashlib.sha256(dataset.read_bytes()).hexdigest() == expected
     raw = pd.read_csv(dataset, dtype={'source_application_id': str})
     data = raw[raw.split.eq('train') & raw.row_origin.eq('original')].reset_index(drop=True)
     assert len(data) == meta['dataset']['training_rows'] == 1055

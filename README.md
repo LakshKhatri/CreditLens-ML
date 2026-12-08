@@ -1,9 +1,9 @@
-# CreditLens ? Credit Card Approval Prediction
+# CreditLens - Credit Card Approval Prediction
 
 An academic machine learning application that explains historical credit-card approval predictions and lets users explore hypothetical inputs. Built with React, FastAPI and six saved scikit-learn-compatible pipelines. CatBoost provides the primary decision.
 
 **Repository:** https://github.com/LakshKhatri/CreditLens-ML  
-**Live application:** Deployment in progress; the verified URL will be recorded here after release.
+**Live application:** https://creditlens-ml-q08s.onrender.com
 
 ## Features
 
@@ -84,10 +84,18 @@ Health endpoint: `/api/health`. Model facts: `/api/model`. Interactive API docum
 
 `data/original_applications.csv` contains the 1,319 original experimental applications with the preserved split and source identifiers; `AER_credit_card_data.csv` retains the original local AER table. See [data provenance](data/DATA_PROVENANCE.md) and [data license](data/LICENSE-AER.txt). Expanded synthetic data with unverified generation provenance is excluded from publication and was never used for the preserved experiment. The original expanded-file checksum remains in model metadata as historical evidence, not a checksum of the redistributed original-only CSV.
 
-Training defaults to the original-only experimental CSV when the original expanded file is absent. Retraining changes artifacts and is not necessary for inference. The historical comparison-rebuild command requires the exact original expanded-file checksum; use the six supplied pipelines for deployment. Saved folds, OOF probabilities and final test predictions support report reproduction without refitting. No claim is made that the complete expanded dataset was trained on.
+Training defaults to the original-only experimental CSV when the original expanded file is absent. Retraining changes artifacts and is not necessary for inference. The comparison rebuild verifies either the historical expanded-file checksum or the checksum of the published original-only extract; use the six supplied pipelines for deployment. Saved folds, OOF probabilities and final test predictions support report reproduction without refitting. No claim is made that the complete expanded dataset was trained on.
 
 ## Documentation and screenshots
 
-The final academic report and genuine application screenshots will be added to `documentation/` after live verification. Historical implementation notes are retained there for provenance; the current README and final report take precedence over historical local-only instructions.
+The [editable Word report](documentation/CreditLens_Final_Report.docx) and [30-page PDF report](documentation/CreditLens_Final_Report.pdf) contain the methodology, six model explanations, mathematical foundations, genuine figures and deployed screenshots. Historical implementation notes are retained for provenance; the current README and final report take precedence over historical local-only instructions.
+
+![Deployed applicant prediction](documentation/screenshots/deployed_prediction.png)
+
+![Deployed income exploration](documentation/screenshots/deployed_graph.png)
+
+![Deployed six-model comparison](documentation/screenshots/deployed_studio.png)
+
+Verification: **41 Python tests, 16 frontend tests, production build, dependency check, and 13 hosted API checks passed**. Live browser checks covered predictions, scenario selection, six-model comparison and currency conversion. All six model artifact hashes match the original project. Verification evidence and reproducible figure-generation scripts are included.
 
 Submitted by Laksh Khatri (1024030345), Harshvardhan Singh (1024030341), and Abhiraj Singh (1024030350). Submitted to Deepti Gupta.

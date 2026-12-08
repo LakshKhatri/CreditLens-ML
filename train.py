@@ -102,7 +102,10 @@ def load_dataset(dataset, source_map=None, originals_only=True):
     return d, counts
 
 
-def train(dataset=ROOT / 'AER_CreditCard_15000.csv', source_map=None, originals_only=True):
+def train(dataset=None, source_map=None, originals_only=True):
+    if dataset is None:
+        historical = ROOT / 'AER_CreditCard_15000.csv'
+        dataset = historical if historical.exists() else ROOT / 'data/original_applications.csv'
     dataset = Path(dataset)
     raw = pd.read_csv(dataset)
     d, counts = load_dataset(dataset, source_map, originals_only)

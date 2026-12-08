@@ -1,0 +1,236 @@
+{
+  "validation": [
+    {
+      "model": "Logistic Regression",
+      "threshold": 0.7564612667969042,
+      "accuracy": 0.7914691943127962,
+      "balanced_accuracy": 0.7546398027503534,
+      "precision": 0.900804289544236,
+      "recall": 0.8215158924205379,
+      "f1": 0.8593350383631714,
+      "roc_auc": 0.8115347714400669,
+      "confusion_matrix": [
+        [
+          163,
+          74
+        ],
+        [
+          146,
+          672
+        ]
+      ]
+    },
+    {
+      "model": "Decision Tree",
+      "threshold": 0.8529411764705882,
+      "accuracy": 0.7440758293838863,
+      "balanced_accuracy": 0.7390620325379386,
+      "precision": 0.9053254437869822,
+      "recall": 0.7481662591687042,
+      "f1": 0.8192771084337349,
+      "roc_auc": 0.7932179959353368,
+      "confusion_matrix": [
+        [
+          173,
+          64
+        ],
+        [
+          206,
+          612
+        ]
+      ]
+    },
+    {
+      "model": "Random Forest",
+      "threshold": 0.8029109750586925,
+      "accuracy": 0.7165876777251184,
+      "balanced_accuracy": 0.7468096520276892,
+      "precision": 0.9233278955954323,
+      "recall": 0.6919315403422983,
+      "f1": 0.7910552061495457,
+      "roc_auc": 0.8174615456036645,
+      "confusion_matrix": [
+        [
+          190,
+          47
+        ],
+        [
+          252,
+          566
+        ]
+      ]
+    },
+    {
+      "model": "Extra Trees",
+      "threshold": 0.7744681536587785,
+      "accuracy": 0.728909952606635,
+      "balanced_accuracy": 0.7352759122280338,
+      "precision": 0.9079754601226994,
+      "recall": 0.7237163814180929,
+      "f1": 0.8054421768707483,
+      "roc_auc": 0.7976334168962067,
+      "confusion_matrix": [
+        [
+          177,
+          60
+        ],
+        [
+          226,
+          592
+        ]
+      ]
+    },
+    {
+      "model": "XGBoost",
+      "threshold": 0.778205931186676,
+      "accuracy": 0.7696682464454976,
+      "balanced_accuracy": 0.7525687846244313,
+      "precision": 0.9066478076379066,
+      "recall": 0.7836185819070904,
+      "f1": 0.8406557377049181,
+      "roc_auc": 0.8254670751962696,
+      "confusion_matrix": [
+        [
+          171,
+          66
+        ],
+        [
+          177,
+          641
+        ]
+      ]
+    },
+    {
+      "model": "CatBoost",
+      "threshold": 0.8195131625146552,
+      "accuracy": 0.7601895734597156,
+      "balanced_accuracy": 0.759942434465043,
+      "precision": 0.9160530191458026,
+      "recall": 0.7603911980440098,
+      "f1": 0.8309953239812959,
+      "roc_auc": 0.8180805298505153,
+      "confusion_matrix": [
+        [
+          180,
+          57
+        ],
+        [
+          196,
+          622
+        ]
+      ]
+    }
+  ],
+  "test": {
+    "accuracy": 0.8068181818181818,
+    "balanced_accuracy": 0.8454319966928483,
+    "precision": 0.9695121951219512,
+    "recall": 0.775609756097561,
+    "f1": 0.8617886178861789,
+    "roc_auc": 0.9444398511781728,
+    "confusion_matrix": [
+      [
+        54,
+        5
+      ],
+      [
+        46,
+        159
+      ]
+    ]
+  },
+  "training_rows": 1055,
+  "test_rows": 264,
+  "train_describe": {
+    "reports": {
+      "count": 1055.0,
+      "mean": 0.41896,
+      "std": 1.29984,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 14.0
+    },
+    "age": {
+      "count": 1050.0,
+      "mean": 33.1173,
+      "std": 9.79267,
+      "min": 18.16667,
+      "25%": 25.41667,
+      "50%": 31.16667,
+      "75%": 38.8125,
+      "max": 83.5
+    },
+    "income": {
+      "count": 1055.0,
+      "mean": 3.35793,
+      "std": 1.71649,
+      "min": 0.21,
+      "25%": 2.2105,
+      "50%": 2.9,
+      "75%": 3.91,
+      "max": 13.5
+    },
+    "dependents": {
+      "count": 1055.0,
+      "mean": 1.01517,
+      "std": 1.27215,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 2.0,
+      "max": 6.0
+    },
+    "months": {
+      "count": 1055.0,
+      "mean": 54.20758,
+      "std": 65.26396,
+      "min": 0.0,
+      "25%": 12.0,
+      "50%": 30.0,
+      "75%": 70.0,
+      "max": 540.0
+    },
+    "majorcards": {
+      "count": 1055.0,
+      "mean": 0.81706,
+      "std": 0.3868,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0
+    },
+    "active": {
+      "count": 1055.0,
+      "mean": 6.86066,
+      "std": 6.17599,
+      "min": 0.0,
+      "25%": 2.0,
+      "50%": 6.0,
+      "75%": 11.0,
+      "max": 44.0
+    }
+  },
+  "low_age_training": 5,
+  "importance": {
+    "reports": 31.356659266306735,
+    "age": 7.472346732116966,
+    "income": 14.340680288873859,
+    "dependents": 7.76516771006994,
+    "months": 9.913829632847396,
+    "majorcards": 2.473477419276388,
+    "active": 21.604350150728866,
+    "owner": 3.2417530582915846,
+    "selfemp": 1.8317357414882918
+  },
+  "artifact_hashes": {
+    "models\\credit_card_approval.joblib": "ab4ca0ce12e5f317f29702bb4ddda332161fb2e5e451f3120aac6b73ec10a8d1",
+    "models\\comparison\\decision_tree.joblib": "344a879fe6622630d8f696f552b28c1a5abd87cfd40e48333d76df9a9edca37f",
+    "models\\comparison\\extra_trees.joblib": "4fe5bac8af9bfac3cba6a39262e30ea3757d9ffca97488ae1f18ebcfe97ac8d5",
+    "models\\comparison\\logistic_regression.joblib": "79d0c093b1e3dc36b3e5a4ffea76e90b3da366c728e1fc34229c4a9079c2e178",
+    "models\\comparison\\random_forest.joblib": "6c62ff489299d8d2e917a488d1f225a91ed03e17165d3c6335d68c3d63017225",
+    "models\\comparison\\xgboost.joblib": "f28ab1921c2a7a288a618d2428b1c650e475924983662eda7460c682e66b8dc8"
+  }
+}

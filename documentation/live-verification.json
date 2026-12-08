@@ -1,0 +1,199 @@
+{
+  "base_url": "https://creditlens-ml-q08s.onrender.com",
+  "checks": [
+    {
+      "path": "/api/health",
+      "status": 200
+    },
+    {
+      "path": "/api/model",
+      "status": 200
+    },
+    {
+      "path": "/api/analyse",
+      "status": 200
+    },
+    {
+      "path": "/api/what-if",
+      "status": 200
+    },
+    {
+      "path": "/api/income-search",
+      "status": 200
+    },
+    {
+      "path": "/api/compare-models",
+      "status": 200
+    },
+    {
+      "path": "/api/analyse",
+      "status": 200
+    },
+    {
+      "path": "/api/analyse",
+      "status": 200
+    },
+    {
+      "path": "/api/analyse",
+      "status": 422
+    },
+    {
+      "path": "/api/analyse",
+      "status": 422
+    },
+    {
+      "path": "/api/income-search",
+      "status": 422
+    },
+    {
+      "path": "/api/analyse (untrusted origin)",
+      "status": 403
+    },
+    {
+      "path": "/",
+      "status": 200
+    }
+  ],
+  "baseline": {
+    "approval_probability": 0.9318384078292717,
+    "predicted_label": 1,
+    "predicted_outcome": "Approved",
+    "threshold": 0.8195131625146552
+  },
+  "scenario": {
+    "changes": {
+      "income": {
+        "original": 2.315,
+        "updated": 1.41
+      }
+    },
+    "original": {
+      "approval_probability": 0.9318384078292717,
+      "predicted_label": 1,
+      "predicted_outcome": "Approved",
+      "threshold": 0.8195131625146552
+    },
+    "updated": {
+      "approval_probability": 0.7687653092066488,
+      "predicted_label": 0,
+      "predicted_outcome": "Rejected",
+      "threshold": 0.8195131625146552
+    },
+    "probability_change_percentage_points": -16.307309862262297,
+    "label_changed": true,
+    "threshold": 0.8195131625146552,
+    "imputed_fields": {
+      "original": [],
+      "updated": []
+    },
+    "interpretation": "Hypothetical changes in the model's prediction, not causal effects, financial advice, or guaranteed real-world approval. Imputed fields use saved training medians, not known applicant facts."
+  },
+  "income_search_summary": {
+    "point_count": 134,
+    "nearest": [
+      {
+        "id": "12",
+        "income": 14100.0,
+        "model_income": 1.41,
+        "approval_probability": 0.7687653092066488,
+        "threshold": 0.8195131625146552,
+        "predicted_label": 0,
+        "predicted_outcome": "Rejected",
+        "margin_percentage_points": -5.074785330800646,
+        "is_baseline": false,
+        "income_change": -9050.0,
+        "score_change_percentage_points": -16.307309862262297
+      }
+    ]
+  },
+  "comparison": {
+    "models": [
+      {
+        "model_name": "Logistic Regression",
+        "available": true,
+        "active": false,
+        "approval_probability": 0.8639337239014437,
+        "threshold": 0.7564612667969042,
+        "predicted_label": 1,
+        "predicted_outcome": "Approved",
+        "margin_percentage_points": 10.747245710453956,
+        "source": "Rebuilt from recorded settings; validation threshold reproduced exactly"
+      },
+      {
+        "model_name": "Decision Tree",
+        "available": true,
+        "active": false,
+        "approval_probability": 0.8852459016393442,
+        "threshold": 0.8529411764705882,
+        "predicted_label": 1,
+        "predicted_outcome": "Approved",
+        "margin_percentage_points": 3.2304725168756043,
+        "source": "Rebuilt from recorded settings; validation threshold reproduced exactly"
+      },
+      {
+        "model_name": "Random Forest",
+        "available": true,
+        "active": false,
+        "approval_probability": 0.7393662456912694,
+        "threshold": 0.8029109750586925,
+        "predicted_label": 0,
+        "predicted_outcome": "Rejected",
+        "margin_percentage_points": -6.354472936742306,
+        "source": "Rebuilt from recorded settings; validation threshold reproduced exactly"
+      },
+      {
+        "model_name": "Extra Trees",
+        "available": true,
+        "active": false,
+        "approval_probability": 0.8164371133071694,
+        "threshold": 0.7744681536587786,
+        "predicted_label": 1,
+        "predicted_outcome": "Approved",
+        "margin_percentage_points": 4.196895964839076,
+        "source": "Rebuilt and newly validated; threshold differs from recorded value"
+      },
+      {
+        "model_name": "XGBoost",
+        "available": true,
+        "active": false,
+        "approval_probability": 0.7946227192878723,
+        "threshold": 0.778205931186676,
+        "predicted_label": 1,
+        "predicted_outcome": "Approved",
+        "margin_percentage_points": 1.641678810119629,
+        "source": "Rebuilt from recorded settings; validation threshold reproduced exactly"
+      },
+      {
+        "model_name": "CatBoost",
+        "available": true,
+        "active": true,
+        "approval_probability": 0.7687653092066488,
+        "threshold": 0.8195131625146552,
+        "predicted_label": 0,
+        "predicted_outcome": "Rejected",
+        "margin_percentage_points": -5.074785330800646,
+        "source": "Existing active artifact, preserved unchanged"
+      }
+    ],
+    "available_count": 6,
+    "requested_count": 6,
+    "approved_count": 4,
+    "rejected_count": 2,
+    "interpretation": "Model agreement, not approval confidence or a lending decision. CatBoost remains the active CreditLens model."
+  },
+  "inr_prediction": {
+    "approval_probability": 0.9179335685524285,
+    "predicted_label": 1,
+    "predicted_outcome": "Approved",
+    "threshold": 0.8195131625146552
+  },
+  "verified_on": "2026-12-08",
+  "artifact_hashes": {
+    "models\\credit_card_approval.joblib": "ab4ca0ce12e5f317f29702bb4ddda332161fb2e5e451f3120aac6b73ec10a8d1",
+    "models\\comparison\\decision_tree.joblib": "344a879fe6622630d8f696f552b28c1a5abd87cfd40e48333d76df9a9edca37f",
+    "models\\comparison\\extra_trees.joblib": "4fe5bac8af9bfac3cba6a39262e30ea3757d9ffca97488ae1f18ebcfe97ac8d5",
+    "models\\comparison\\logistic_regression.joblib": "79d0c093b1e3dc36b3e5a4ffea76e90b3da366c728e1fc34229c4a9079c2e178",
+    "models\\comparison\\random_forest.joblib": "6c62ff489299d8d2e917a488d1f225a91ed03e17165d3c6335d68c3d63017225",
+    "models\\comparison\\xgboost.joblib": "f28ab1921c2a7a288a618d2428b1c650e475924983662eda7460c682e66b8dc8"
+  }
+}

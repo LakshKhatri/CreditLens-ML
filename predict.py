@@ -2,7 +2,7 @@
 
 Use raw values in the same units and coding as AER_CreditCard_15000.csv.
 Income is annual income in USD 10,000 units (2.315 = USD 23,150/year).
-See PROJECT_STATUS.md for verified definitions and source references.
+See documentation/PROJECT_STATUS_HISTORY.md for verified definitions and source references.
 Dependents interpretation and majorcards count semantics remain unresolved;
 keep the existing encoding, including majorcards restricted to 0/1.
 Numerical missing values may be None or NaN; categories must match exactly.
