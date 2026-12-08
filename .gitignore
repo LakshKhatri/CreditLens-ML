@@ -19,6 +19,9 @@ documentation/rendered/
 *.zip
 .DS_Store
 Thumbs.db
+~$*
+*.tmp
+*.bak
 
 # Expanded data has unverified synthetic provenance; preserve locally only.
 AER_CreditCard_15000.csv
