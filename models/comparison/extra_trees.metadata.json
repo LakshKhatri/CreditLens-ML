@@ -1,0 +1,78 @@
+{
+  "source": "Rebuilt and newly validated; threshold differs from recorded value",
+  "model_name": "Extra Trees",
+  "candidate": 0,
+  "recorded_threshold": 0.7744681536587785,
+  "threshold": 0.7744681536587786,
+  "threshold_exact_match": false,
+  "oof_exact_match": false,
+  "max_oof_absolute_difference": 3.3306690738754696e-16,
+  "validation": {
+    "accuracy": 0.728909952606635,
+    "balanced_accuracy": 0.7352759122280338,
+    "roc_auc": 0.7976334168962067
+  },
+  "recorded_validation": {
+    "model": "Extra Trees",
+    "candidate": 0,
+    "threshold": 0.7744681536587785,
+    "accuracy": 0.728909952606635,
+    "balanced_accuracy": 0.7352759122280338,
+    "roc_auc": 0.7976334168962067
+  },
+  "training_rows": 1055,
+  "synthetic_rows_used": 0,
+  "test_rows_used": 0,
+  "dataset_sha256": "4bd258c7fb1b0ddaa8912bf2882d72e6d13816a8ae49c6fd0f6c42334edda05d",
+  "seed": 42,
+  "folds": 5,
+  "settings": {
+    "bootstrap": false,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": 8,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 10,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 250,
+    "n_jobs": 4,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "feature_columns": [
+    "reports",
+    "age",
+    "income",
+    "dependents",
+    "months",
+    "majorcards",
+    "active",
+    "owner",
+    "selfemp"
+  ],
+  "class_labels": {
+    "0": "Rejected",
+    "1": "Approved"
+  },
+  "approval_class": 1,
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "xgboost": "3.4.1",
+    "catboost": "1.2.10",
+    "nbclient": "0.11.0",
+    "nbformat": "5.11.1",
+    "ipykernel": "7.4.0"
+  }
+}

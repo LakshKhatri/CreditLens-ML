@@ -1,0 +1,21 @@
+# Existing saved-model environment; preserve these versions.
+numpy==2.5.4
+pandas==3.1.0
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+# Local interface and contribution chart.
+streamlit==1.67.0
+altair==6.3.0
+
+# CreditLens local API and integration checks.
+fastapi==0.162.5
+uvicorn==0.54.0
+httpx==0.28.1
+
+# Six-model training and executable notebook.
+xgboost==3.4.1
+catboost==1.2.10
+nbclient==0.11.0
+nbformat==5.11.1
+ipykernel==7.4.0

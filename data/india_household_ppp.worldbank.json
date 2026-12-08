@@ -1,0 +1,92 @@
+[
+  {
+    "page": 1,
+    "pages": 1,
+    "per_page": 10,
+    "total": 5,
+    "sourceid": "2",
+    "lastupdated": "2026-11-11"
+  },
+  [
+    {
+      "indicator": {
+        "id": "PA.NUS.PRVT.PP",
+        "value": "PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $)"
+      },
+      "country": {
+        "id": "IN",
+        "value": "India"
+      },
+      "countryiso3code": "IND",
+      "date": "2025",
+      "value": 19.8389160640447,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 2
+    },
+    {
+      "indicator": {
+        "id": "PA.NUS.PRVT.PP",
+        "value": "PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $)"
+      },
+      "country": {
+        "id": "IN",
+        "value": "India"
+      },
+      "countryiso3code": "IND",
+      "date": "2024",
+      "value": 19.8969156536629,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 2
+    },
+    {
+      "indicator": {
+        "id": "PA.NUS.PRVT.PP",
+        "value": "PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $)"
+      },
+      "country": {
+        "id": "IN",
+        "value": "India"
+      },
+      "countryiso3code": "IND",
+      "date": "2023",
+      "value": 19.5170917128505,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 2
+    },
+    {
+      "indicator": {
+        "id": "PA.NUS.PRVT.PP",
+        "value": "PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $)"
+      },
+      "country": {
+        "id": "IN",
+        "value": "India"
+      },
+      "countryiso3code": "IND",
+      "date": "2022",
+      "value": 19.2339290570959,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 2
+    },
+    {
+      "indicator": {
+        "id": "PA.NUS.PRVT.PP",
+        "value": "PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $)"
+      },
+      "country": {
+        "id": "IN",
+        "value": "India"
+      },
+      "countryiso3code": "IND",
+      "date": "2021",
+      "value": 19.4689502716064,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 2
+    }
+  ]
+]

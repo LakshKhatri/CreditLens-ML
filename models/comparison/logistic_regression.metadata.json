@@ -1,0 +1,73 @@
+{
+  "source": "Rebuilt from recorded settings; validation threshold reproduced exactly",
+  "model_name": "Logistic Regression",
+  "candidate": 0,
+  "recorded_threshold": 0.7564612667969042,
+  "threshold": 0.7564612667969042,
+  "threshold_exact_match": true,
+  "oof_exact_match": true,
+  "max_oof_absolute_difference": 0.0,
+  "validation": {
+    "accuracy": 0.7914691943127962,
+    "balanced_accuracy": 0.7546398027503534,
+    "roc_auc": 0.8115347714400669
+  },
+  "recorded_validation": {
+    "model": "Logistic Regression",
+    "candidate": 0,
+    "threshold": 0.7564612667969042,
+    "accuracy": 0.7914691943127962,
+    "balanced_accuracy": 0.7546398027503534,
+    "roc_auc": 0.8115347714400669
+  },
+  "training_rows": 1055,
+  "synthetic_rows_used": 0,
+  "test_rows_used": 0,
+  "dataset_sha256": "4bd258c7fb1b0ddaa8912bf2882d72e6d13816a8ae49c6fd0f6c42334edda05d",
+  "seed": 42,
+  "folds": 5,
+  "settings": {
+    "C": 1.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": 0.0,
+    "max_iter": 2000,
+    "n_jobs": null,
+    "penalty": "deprecated",
+    "random_state": 42,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "feature_columns": [
+    "reports",
+    "age",
+    "income",
+    "dependents",
+    "months",
+    "majorcards",
+    "active",
+    "owner",
+    "selfemp"
+  ],
+  "class_labels": {
+    "0": "Rejected",
+    "1": "Approved"
+  },
+  "approval_class": 1,
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "xgboost": "3.4.1",
+    "catboost": "1.2.10",
+    "nbclient": "0.11.0",
+    "nbformat": "5.11.1",
+    "ipykernel": "7.4.0"
+  }
+}

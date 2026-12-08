@@ -1,0 +1,452 @@
+{
+  "model": {
+    "name": "CatBoost",
+    "threshold": 0.8195131625146552,
+    "evaluation": {
+      "accuracy": 0.8068181818181818,
+      "balanced_accuracy": 0.8454319966928483,
+      "roc_auc": 0.9444398511781728
+    },
+    "dataset": {
+      "name": "AER_CreditCard_15000.csv",
+      "sha256": "4bd258c7fb1b0ddaa8912bf2882d72e6d13816a8ae49c6fd0f6c42334edda05d",
+      "rows": 15000,
+      "training_rows": 1055,
+      "test_rows": 264,
+      "original_rows": 1319,
+      "synthetic_rows": 13681,
+      "used_rows": 1319,
+      "excluded_synthetic_rows": 13681,
+      "training_synthetic_rows": 0,
+      "mode": "originals_only",
+      "original_test_rows": 264,
+      "breakdown": [
+        {
+          "split": "test",
+          "row_origin": "original",
+          "card": "no",
+          "rows": 59
+        },
+        {
+          "split": "test",
+          "row_origin": "original",
+          "card": "yes",
+          "rows": 205
+        },
+        {
+          "split": "train",
+          "row_origin": "original",
+          "card": "no",
+          "rows": 237
+        },
+        {
+          "split": "train",
+          "row_origin": "original",
+          "card": "yes",
+          "rows": 818
+        },
+        {
+          "split": "train",
+          "row_origin": "synthetic",
+          "card": "no",
+          "rows": 3073
+        },
+        {
+          "split": "train",
+          "row_origin": "synthetic",
+          "card": "yes",
+          "rows": 10608
+        }
+      ]
+    },
+    "confusion_matrix": [
+      [
+        54,
+        5
+      ],
+      [
+        46,
+        159
+      ]
+    ],
+    "feature_columns": [
+      "reports",
+      "age",
+      "income",
+      "dependents",
+      "months",
+      "majorcards",
+      "active",
+      "owner",
+      "selfemp"
+    ],
+    "class_labels": {
+      "0": "Rejected",
+      "1": "Approved"
+    },
+    "validation_comparison": [
+      {
+        "model": "Logistic Regression",
+        "candidate": 0,
+        "threshold": 0.7564612667969042,
+        "accuracy": 0.7914691943127962,
+        "balanced_accuracy": 0.7546398027503534,
+        "roc_auc": 0.8115347714400669
+      },
+      {
+        "model": "Decision Tree",
+        "candidate": 0,
+        "threshold": 0.8529411764705882,
+        "accuracy": 0.7440758293838863,
+        "balanced_accuracy": 0.7390620325379386,
+        "roc_auc": 0.7932179959353368
+      },
+      {
+        "model": "Random Forest",
+        "candidate": 0,
+        "threshold": 0.8029109750586925,
+        "accuracy": 0.7165876777251184,
+        "balanced_accuracy": 0.7468096520276892,
+        "roc_auc": 0.8174615456036645
+      },
+      {
+        "model": "Extra Trees",
+        "candidate": 0,
+        "threshold": 0.7744681536587785,
+        "accuracy": 0.728909952606635,
+        "balanced_accuracy": 0.7352759122280338,
+        "roc_auc": 0.7976334168962067
+      },
+      {
+        "model": "XGBoost",
+        "candidate": 0,
+        "threshold": 0.778205931186676,
+        "accuracy": 0.7696682464454976,
+        "balanced_accuracy": 0.7525687846244313,
+        "roc_auc": 0.8254670751962696
+      },
+      {
+        "model": "CatBoost",
+        "candidate": 1,
+        "threshold": 0.8195131625146552,
+        "accuracy": 0.7601895734597156,
+        "balanced_accuracy": 0.759942434465043,
+        "roc_auc": 0.8180805298505153
+      }
+    ],
+    "example": {
+      "reports": 2,
+      "age": 30.75,
+      "income": 23150,
+      "owner": "no",
+      "selfemp": "no",
+      "dependents": 1,
+      "months": 17,
+      "majorcards": 1,
+      "active": 8
+    },
+    "example_source": "Existing training applicant at CSV index 647",
+    "income_units": "API requests: annual USD. ML function inputs and explanation raw values: USD 10,000 units.",
+    "evaluation_source": "Loaded model artifact: original-only held-out test evaluation; see credit_card_approval.ipynb",
+    "limitations": [
+      "Historical recorded decisions do not establish fairness or appropriate lending decisions.",
+      "Dependents sources disagree about an offset of one. Preserve the recorded value without adjustment.",
+      "Major cards retains the observed 0/1 encoding. Whether 1 means exactly one or at least one is unresolved.",
+      "Income is annual USD; gross/net, household/individual and inflation-adjustment bases are unspecified.",
+      "Missing numerical values use saved training medians; ages below 1 are treated as missing.",
+      "Expenditure and share were excluded because of potential outcome leakage.",
+      "Unusual scenarios may be outside representative training inputs. Predictions are model associations, not causal effects or guaranteed approval."
+    ]
+  },
+  "prediction": {
+    "prediction": {
+      "approval_probability": 0.21929019038850622,
+      "predicted_label": 0,
+      "predicted_outcome": "Rejected",
+      "threshold": 0.8195131625146552
+    },
+    "explanation": {
+      "prediction": {
+        "approval_probability": 0.21929019038850622,
+        "predicted_label": 0,
+        "predicted_outcome": "Rejected",
+        "threshold": 0.8195131625146552
+      },
+      "model_statement": "model predicts rejected",
+      "method": "Exact single-reference Shapley values over nine raw inputs",
+      "units": "percentage points of approval probability",
+      "raw_input": {
+        "reports": 2,
+        "age": 30.75,
+        "income": 2.315,
+        "dependents": 1,
+        "months": 17,
+        "majorcards": 1,
+        "active": 8,
+        "owner": "no",
+        "selfemp": "no"
+      },
+      "intercept": 92.54101320871496,
+      "reference_applicant": {
+        "reports": 0.0,
+        "age": 31.16667,
+        "income": 2.9,
+        "dependents": 1.0,
+        "months": 30.0,
+        "majorcards": 1.0,
+        "active": 6.0,
+        "owner": "no",
+        "selfemp": "no"
+      },
+      "contributions": [
+        {
+          "feature": "reports",
+          "input_feature": "reports",
+          "raw_value": 2,
+          "cleaned_value": 2.0,
+          "imputed": false,
+          "imputation_reason": null,
+          "value_after_imputation": 2.0,
+          "reference": {
+            "kind": "saved_training_reference",
+            "value": 0.0
+          },
+          "contribution": -69.90458434451298,
+          "direction": "decreases_model_score"
+        },
+        {
+          "feature": "age",
+          "input_feature": "age",
+          "raw_value": 30.75,
+          "cleaned_value": 30.75,
+          "imputed": false,
+          "imputation_reason": null,
+          "value_after_imputation": 30.75,
+          "reference": {
+            "kind": "saved_training_reference",
+            "value": 31.16667
+          },
+          "contribution": -0.17850477541961096,
+          "direction": "decreases_model_score"
+        },
+        {
+          "feature": "income",
+          "input_feature": "income",
+          "raw_value": 2.315,
+          "cleaned_value": 2.315,
+          "imputed": false,
+          "imputation_reason": null,
+          "value_after_imputation": 2.315,
+          "reference": {
+            "kind": "saved_training_reference",
+            "value": 2.9
+          },
+          "contribution": -3.9650329371724617,
+          "direction": "decreases_model_score"
+        },
+        {
+          "feature": "dependents",
+          "input_feature": "dependents",
+          "raw_value": 1,
+          "cleaned_value": 1.0,
+          "imputed": false,
+          "imputation_reason": null,
+          "value_after_imputation": 1.0,
+          "reference": {
+            "kind": "saved_training_reference",
+            "value": 1.0
+          },
+          "contribution": 0.0,
+          "direction": "zero_at_this_input"
+        },
+        {
+          "feature": "months",
+          "input_feature": "months",
+          "raw_value": 17,
+          "cleaned_value": 17.0,
+          "imputed": false,
+          "imputation_reason": null,
+          "value_after_imputation": 17.0,
+          "reference": {
+            "kind": "saved_training_reference",
+            "value": 30.0
+          },
+          "contribution": 0.5184271564527132,
+          "direction": "increases_model_score"
+        },
+        {
+          "feature": "majorcards",
+          "input_feature": "majorcards",
+          "raw_value": 1,
+          "cleaned_value": 1.0,
+          "imputed": false,
+          "imputation_reason": null,
+          "value_after_imputation": 1.0,
+          "reference": {
+            "kind": "saved_training_reference",
+            "value": 1.0
+          },
+          "contribution": 0.0,
+          "direction": "zero_at_this_input"
+        },
+        {
+          "feature": "active",
+          "input_feature": "active",
+          "raw_value": 8,
+          "cleaned_value": 8.0,
+          "imputed": false,
+          "imputation_reason": null,
+          "value_after_imputation": 8.0,
+          "reference": {
+            "kind": "saved_training_reference",
+            "value": 6.0
+          },
+          "contribution": 2.917700730788008,
+          "direction": "increases_model_score"
+        },
+        {
+          "feature": "owner",
+          "input_feature": "owner",
+          "raw_value": "no",
+          "cleaned_value": "no",
+          "imputed": false,
+          "imputation_reason": null,
+          "value_after_imputation": "no",
+          "reference": {
+            "kind": "saved_training_reference",
+            "value": "no"
+          },
+          "contribution": 0.0,
+          "direction": "zero_at_this_input"
+        },
+        {
+          "feature": "selfemp",
+          "input_feature": "selfemp",
+          "raw_value": "no",
+          "cleaned_value": "no",
+          "imputed": false,
+          "imputation_reason": null,
+          "value_after_imputation": "no",
+          "reference": {
+            "kind": "saved_training_reference",
+            "value": "no"
+          },
+          "contribution": 0.0,
+          "direction": "zero_at_this_input"
+        }
+      ],
+      "largest_positive_contributions": [
+        {
+          "feature": "active",
+          "input_feature": "active",
+          "raw_value": 8,
+          "cleaned_value": 8.0,
+          "imputed": false,
+          "imputation_reason": null,
+          "value_after_imputation": 8.0,
+          "reference": {
+            "kind": "saved_training_reference",
+            "value": 6.0
+          },
+          "contribution": 2.917700730788008,
+          "direction": "increases_model_score"
+        },
+        {
+          "feature": "months",
+          "input_feature": "months",
+          "raw_value": 17,
+          "cleaned_value": 17.0,
+          "imputed": false,
+          "imputation_reason": null,
+          "value_after_imputation": 17.0,
+          "reference": {
+            "kind": "saved_training_reference",
+            "value": 30.0
+          },
+          "contribution": 0.5184271564527132,
+          "direction": "increases_model_score"
+        }
+      ],
+      "largest_negative_contributions": [
+        {
+          "feature": "reports",
+          "input_feature": "reports",
+          "raw_value": 2,
+          "cleaned_value": 2.0,
+          "imputed": false,
+          "imputation_reason": null,
+          "value_after_imputation": 2.0,
+          "reference": {
+            "kind": "saved_training_reference",
+            "value": 0.0
+          },
+          "contribution": -69.90458434451298,
+          "direction": "decreases_model_score"
+        },
+        {
+          "feature": "income",
+          "input_feature": "income",
+          "raw_value": 2.315,
+          "cleaned_value": 2.315,
+          "imputed": false,
+          "imputation_reason": null,
+          "value_after_imputation": 2.315,
+          "reference": {
+            "kind": "saved_training_reference",
+            "value": 2.9
+          },
+          "contribution": -3.9650329371724617,
+          "direction": "decreases_model_score"
+        },
+        {
+          "feature": "age",
+          "input_feature": "age",
+          "raw_value": 30.75,
+          "cleaned_value": 30.75,
+          "imputed": false,
+          "imputation_reason": null,
+          "value_after_imputation": 30.75,
+          "reference": {
+            "kind": "saved_training_reference",
+            "value": 31.16667
+          },
+          "contribution": -0.17850477541961096,
+          "direction": "decreases_model_score"
+        }
+      ],
+      "reconstructed_score": 21.929019038850626,
+      "verification": {
+        "reference_plus_contributions_matches_probability": true
+      },
+      "interpretation": "Exact Shapley contributions in percentage points relative to one saved reference applicant (training numeric medians, owner=no, selfemp=no). Reference probability plus contributions equals this prediction. Correlated-feature combinations can be unusual. These are model associations, not causal effects or bank decision reasons. Imputed values are substitutes, not known applicant facts."
+    }
+  },
+  "what_if": {
+    "changes": {
+      "income": {
+        "original": 2.315,
+        "updated": 3.0
+      }
+    },
+    "original": {
+      "approval_probability": 0.21929019038850622,
+      "predicted_label": 0,
+      "predicted_outcome": "Rejected",
+      "threshold": 0.8195131625146552
+    },
+    "updated": {
+      "approval_probability": 0.2911829803978645,
+      "predicted_label": 0,
+      "predicted_outcome": "Rejected",
+      "threshold": 0.8195131625146552
+    },
+    "probability_change_percentage_points": 7.189279000935827,
+    "label_changed": false,
+    "threshold": 0.8195131625146552,
+    "imputed_fields": {
+      "original": [],
+      "updated": []
+    },
+    "interpretation": "Hypothetical changes in the model's prediction, not causal effects, financial advice, or guaranteed real-world approval. Imputed fields use saved training medians, not known applicant facts."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "country": "India",
+  "country_code": "IND",
+  "indicator": "PA.NUS.PRVT.PP",
+  "indicator_name": "PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $)",
+  "value": 19.8389160640447,
+  "year": 2025,
+  "units": "INR per international dollar",
+  "source": "World Bank, World Development Indicators",
+  "source_url": "https://data.worldbank.org/indicator/PA.NUS.PRVT.PP?locations=IN",
+  "api_url": "https://api.worldbank.org/v2/country/IND/indicator/PA.NUS.PRVT.PP?format=json&per_page=10&mrv=5",
+  "retrieved_on": "2026-11-27",
+  "source_updated": "2026-11-11"
+}

@@ -1,0 +1,60 @@
+{
+  "active_artifact_sha256": "ab4ca0ce12e5f317f29702bb4ddda332161fb2e5e451f3120aac6b73ec10a8d1",
+  "training_rows": 1055,
+  "synthetic_rows_used": 0,
+  "test_rows_used": 0,
+  "models": [
+    {
+      "name": "Logistic Regression",
+      "active": false,
+      "path": "logistic_regression.joblib",
+      "source": "Rebuilt from recorded settings; validation threshold reproduced exactly",
+      "threshold": 0.7564612667969042,
+      "threshold_exact_match": true,
+      "max_oof_absolute_difference": 0.0
+    },
+    {
+      "name": "Decision Tree",
+      "active": false,
+      "path": "decision_tree.joblib",
+      "source": "Rebuilt from recorded settings; validation threshold reproduced exactly",
+      "threshold": 0.8529411764705882,
+      "threshold_exact_match": true,
+      "max_oof_absolute_difference": 0.0
+    },
+    {
+      "name": "Random Forest",
+      "active": false,
+      "path": "random_forest.joblib",
+      "source": "Rebuilt from recorded settings; validation threshold reproduced exactly",
+      "threshold": 0.8029109750586925,
+      "threshold_exact_match": true,
+      "max_oof_absolute_difference": 3.3306690738754696e-16
+    },
+    {
+      "name": "Extra Trees",
+      "active": false,
+      "path": "extra_trees.joblib",
+      "source": "Rebuilt and newly validated; threshold differs from recorded value",
+      "threshold": 0.7744681536587786,
+      "threshold_exact_match": false,
+      "max_oof_absolute_difference": 3.3306690738754696e-16
+    },
+    {
+      "name": "XGBoost",
+      "active": false,
+      "path": "xgboost.joblib",
+      "source": "Rebuilt from recorded settings; validation threshold reproduced exactly",
+      "threshold": 0.778205931186676,
+      "threshold_exact_match": true,
+      "max_oof_absolute_difference": 0.0
+    },
+    {
+      "name": "CatBoost",
+      "active": true,
+      "path": "../credit_card_approval.joblib",
+      "source": "Existing active artifact, preserved unchanged",
+      "threshold": 0.8195131625146552
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-27",
+  "fixture": {
+    "factor": 19.9,
+    "year": 2024,
+    "raw_income_lakh": 15,
+    "rupees": 1500000,
+    "preview_international_dollars": 75377,
+    "api_income_mode": "inr_lakh",
+    "api_income": 15,
+    "model_income": 7.5376884422110555,
+    "switched_usd": 75376.88442211055,
+    "switch_preserves_prediction": true,
+    "mixed_mode_what_if_verified": true
+  },
+  "production": {
+    "factor": 19.8389160640447,
+    "year": 2025,
+    "model_income_for_15_lakh": 7.560896952019184,
+    "model_income_for_16_lakh": 8.064956748820462,
+    "browser_and_proxy_verified": true
+  },
+  "mobile": {
+    "width": 375,
+    "horizontal_overflow": false
+  },
+  "model_artifacts_unchanged": true,
+  "fixture_server_stopped": true
+}
